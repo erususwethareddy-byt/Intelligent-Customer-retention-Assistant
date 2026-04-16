@@ -1,0 +1,40 @@
+# Ignore Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment
+
+venv/
+env/
+
+# Ignore data files (BIG FILES)
+
+data/
+*.csv
+
+# Ignore ML models
+
+models/
+*.pkl
+*.joblib
+*.h5
+
+# Ignore logs
+
+*.log
+
+# Ignore system files
+
+.DS_Store
+Thumbs.db
+
+# Ignore notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Ignore reports (optional if large)
+
+reports/
